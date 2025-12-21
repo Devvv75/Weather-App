@@ -1,26 +1,27 @@
 name: weather_ui
-description: A new Flutter project
-
+description: Weather UI with Riverpod, options, dialogs, images, and custom loading
 publish_to: "none"
-
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ">=3.4.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-  weather_icons: 3.0.0
   flutter_riverpod: ^2.4.0
-
+  http: ^1.2.2
+  intl: ^0.20.2
+  shared_preferences: ^2.3.2
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^3.0.0
-
 flutter:
   uses-material-design: true
+  assets:
+    - assets/images/sunny.jpg
+    - assets/images/rain.jpg
+    - assets/images/night.jpg
